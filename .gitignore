@@ -1,0 +1,25 @@
+venv/
+__pycache__/
+
+dist/
+
+
+# virtual env
+env/
+.env
+
+# dev test
+core/
+my_app/
+db.sqlite3
+manage.py
+
+# ide configs
+.vscode/
+.idea/
+
+# caches
+paynet_sdk.egg-info/
+
+.DS_Store
+build/
